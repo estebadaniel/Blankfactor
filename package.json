@@ -1,0 +1,31 @@
+{
+  "name": "blankfactor-automation-senior",
+  "version": "2.0.0",
+  "description": "Blankfactor QA Automation - Senior Version with Page Object Model",
+  "main": "index.js",
+  "scripts": {
+    "test": "cypress run",
+    "test:headed": "cypress run --headed",
+    "test:chrome": "cypress run --browser chrome",
+    "test:firefox": "cypress run --browser firefox",
+    "test:edge": "cypress run --browser edge",
+    "open": "cypress open",
+    "test:smoke": "cypress run --spec 'cypress/e2e/**/*smoke*.cy.js'",
+    "test:critical": "cypress run --spec 'cypress/e2e/**/*critical*.cy.js'",
+    "test:regression": "cypress run --spec 'cypress/e2e/**/*.cy.js'"
+  },
+  "keywords": [
+    "cypress",
+    "automation",
+    "qa",
+    "testing",
+    "e2e",
+    "page-object-model"
+  ],
+  "author": "Daniel Ortiz - Senior QA Engineer",
+  "license": "MIT",
+  "devDependencies": {
+    "cypress": "^13.6.0",
+    "cypress-mochawesome-reporter": "^3.8.0"
+  }
+}
